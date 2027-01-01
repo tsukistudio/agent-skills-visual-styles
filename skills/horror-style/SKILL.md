@@ -143,3 +143,15 @@ Horror benefits from lowpoly-style efficiency:
 - `liminal-space-style`, `folk-horror-style`, `mascot-puppet-horror`, `dream-weirdcore-style`
 - `indie-horror-aesthetics`
 
+
+
+## Bab hasil gabungan (konsolidasi 2027-01-01)
+
+- `analog-found-footage-horror` → `references/merged-analog-found-footage-horror.md`
+- `body-horror-style` → `references/merged-body-horror-style.md`
+- `cosmic-eldritch-horror` → `references/merged-cosmic-eldritch-horror.md`
+- `folk-horror-style` → `references/merged-folk-horror-style.md`
+- `indie-horror-aesthetics` → `references/merged-indie-horror-aesthetics.md`
+- `mascot-puppet-horror` → `references/merged-mascot-puppet-horror.md`
+- `liminal-space-style` → `references/merged-liminal-space-style.md`
+- `dream-weirdcore-style` → `references/merged-dream-weirdcore-style.md`
